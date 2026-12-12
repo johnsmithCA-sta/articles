@@ -13,6 +13,8 @@ johnsmithCA-sta 的文章仓库。AI Agent、LLM、长期记忆与个性化方�
 | 2026-11-10 | [关于《The components of agent memory》的分析思考](./2026-11-10-components-of-agent-memory-analysis.md) | 以 Anthropic 的 Agent 记忆四层拆解为参照，讨论在已有自维护记忆体系的条件下，哪些组件可以直接迁移、哪些必须附加条件。核心判断：迁移边界由「事实源是否唯一」决定；附一套单机长周期实践的实测数据与写入权/读取路径/回滚可判定三问判据。 |
 | 2026-12-08 | [讯飞X2手写本接入AI时代知识库实操](./2026-12-08-iflytek-x2-ai-knowledge-base-pipeline.md) | 一台被厂商放弃的墨水屏设备怎么接进 AI 知识库。完整实操：精简预装包、逆向三个 SQLite 库定位手写与录音的真实存储、写一个 16KB 的转换 App、隔离专用 Vault 接入 Obsidian 与 ima。附全部脚本与高频报错。 |
 
+| 2026-12-12 | [规则只增不减：给 AI Agent 记忆库设计一套退役机制](./2026-12-12-agent-memory-retirement-design.md) | 从 Anthropic 的「规则库每加 20 条才删 1 条」说起，把同一套诊断用在自己的跨会话记忆库上。核心判断：缺的不是删除按钮，而是「续期必须付一次解释」；附三型分类表、五条判据，以及一次差点上线的假指标复盘。 |
+
 ## 许可
 
 所有文章以 [CC BY-SA 4.0](./LICENSE) 授权：署名—相同方式共享。
